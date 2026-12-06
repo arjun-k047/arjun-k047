@@ -27,8 +27,6 @@ MCA 2026 graduate (CGPA 8.49), based in Kerala. Open to security engineering and
 | **[Charon](https://github.com/arjun-k047/charon)** | LLM agent that investigates suspicious files over MCP and returns a cited verdict, with a prompt-injection red-team harness | Python, FastAPI, PostgreSQL, Docker, CI |
 | **[Bone Fracture Detection](https://github.com/arjun-k047/bone-fracture-detection)** | YOLOv11 fracture detection on pediatric wrist X-rays (GRAZPEDWRI-DX), with a Flask app for local inference | Python, Ultralytics, Flask |
 
-**Next:** Charon-SOC, on prompt injection through the logs a SOC agent reads.
-
 ## Open source
 
 - [microsoft/PyRIT](https://github.com/microsoft/PyRIT): merged pull request [#3392](https://github.com/microsoft/PyRIT/pull/3392)
