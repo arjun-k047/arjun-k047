@@ -38,6 +38,7 @@ An LLM agent that investigates suspicious files and URLs and names the tool behi
 - **[Hermes](https://github.com/arjun-k047/hermes):** terminal chat in Rust with experimental end-to-end encryption, not yet independently reviewed
 - **[Wazuh detection lab](https://github.com/arjun-k047/wazuh-detection-lab):** default rules missed 5 of 11 attack tests, so I wrote 7 of my own
 - **[Bone fracture detection](https://github.com/arjun-k047/bone-fracture-detection):** YOLOv11 on wrist X-rays, mAP50 0.797, not for clinical use
+- **[Route Food Finder](https://github.com/arjun-k047/route-food-finder):** well-rated restaurants along a driving route, with FastAPI, React and Google's Routes and Places APIs, in early development
 
 ### Open source
 
