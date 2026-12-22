@@ -23,6 +23,7 @@ I am looking for a role in **AI security**, **security engineering** or a **SOC*
 
 - **Forged documents made a RAG system invent an answer in 71 of 90 attempts.** Sanitising and datamarking the documents did not stop it. [Results](https://github.com/arjun-k047/mnemosyne/blob/main/docs/results/poisoning-and-defenses-dev.md), one model, development set
 - **A SIEM's default rules missed 5 of 11 attack tests.** I wrote 7 custom rules from what I learned. [Attack tests](https://github.com/arjun-k047/wazuh-detection-lab/blob/main/docs/attack-tests.md)
+- **A Splunk rule tuned on replayed attacks caught 7 of 10 held-out samples, with no false alarms.** Then I ran the attacks live, with Microsoft Defender on and off. [Detections](https://github.com/arjun-k047/splunk-detection-lab#detections)
 
 ## Projects
 
@@ -30,7 +31,8 @@ I am looking for a role in **AI security**, **security engineering** or a **SOC*
 |---|---|---|
 | **[Mnemosyne](https://github.com/arjun-k047/mnemosyne)** | Answers security questions from MITRE ATT&CK, CISA KEV and NVD with citations, and poisons its own sources to test the defenses | Python, PostgreSQL, BM25, Gemini |
 | **[Charon](https://github.com/arjun-k047/charon)** | LLM agent that examines suspicious files and URLs, cites the tool behind every finding, and is tested with planted prompt injections | Python, MCP, FastAPI, Docker |
-| **[Hermes](https://github.com/arjun-k047/hermes)** | Live terminal chat. The server keeps a message only until it is delivered, and its access rules face more than 500 allowed, refused and hostile cases | Rust, Firebase, SQLite |
+| **[Hermes](https://github.com/arjun-k047/hermes)** | Live terminal chat with end-to-end encryption (X25519 and ML-KEM). The server keeps a message only until it is delivered, and its access rules face more than 500 allowed, refused and hostile cases | Rust, Firebase, SQLite |
+| **[Splunk detection lab](https://github.com/arjun-k047/splunk-detection-lab)** | Splunk on Google Cloud: 8 scheduled detections mapped to MITRE ATT&CK, tested with replayed and live attacks, and 6 incident reports | Splunk, SPL, Sysmon, Sigma, Google Cloud |
 | **[Wazuh detection lab](https://github.com/arjun-k047/wazuh-detection-lab)** | SIEM lab on Google Cloud: 7 rules mapped to MITRE ATT&CK, their tests and 5 triage reports | Wazuh, Suricata, Google Cloud |
 | **[Bone fracture detection](https://github.com/arjun-k047/bone-fracture-detection)** | MCA final-year project: YOLOv11 on wrist X-rays, peak mAP50 0.797. Not for clinical use | Python, YOLOv11, Flask |
 
@@ -47,10 +49,10 @@ I am looking for a role in **AI security**, **security engineering** or a **SOC*
 
 - **MCA**, 2026, CGPA 8.49
 - **Paper:** [*Latent Subspace Alignment in Large Audio-Language Models: A Unified Fusion Protocol*](https://www.ijrar.org/viewfull.php?&p_id=IJRAR26A2464), IJRAR, Vol. 13, Issue 1, February 2026. Co-authored
-- **Certifications:** Fortinet NSE 1, 2 and 3, Fortinet FortiGate 7.6 Operator, Cisco Network Defense
+- **Certifications:** Fortinet NSE 1, 2 and 3, Fortinet FortiGate 7.6 Operator, Cisco Network Defense, Cisco Networking Basics
 
 ## Tools I work with
 
-**Build:** Python, FastAPI, PostgreSQL, Docker, GitHub Actions, Git, Linux<br>
+**Build:** Python, Rust, FastAPI, PostgreSQL, Firebase, Docker, GitHub Actions, Git, Linux<br>
 **AI security:** prompt-injection testing, RAG poisoning, MCP<br>
-**Detection:** Wazuh, Suricata, Wireshark, MITRE ATT&CK, Google Cloud
+**Detection:** Splunk (SPL), Sigma, Sysmon, Wazuh, Suricata, Wireshark, MITRE ATT&CK, Google Cloud
